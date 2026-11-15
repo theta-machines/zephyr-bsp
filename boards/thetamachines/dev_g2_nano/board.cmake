@@ -15,6 +15,7 @@ board_runner_args(
     "--tool-opt=-Oload.post_reset=off"
     "--tool-opt=-Oresume_on_disconnect=false"
     "--tool-opt=--log-level=pyocd.board.mbed_board=error"
+    "--frequency=24000000"
 )
 
 include(${ZEPHYR_BASE}/boards/common/pyocd.board.cmake)
