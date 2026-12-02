@@ -13,4 +13,4 @@ blobs:
     sha256: 86ebfe3935df7434ef2a31e1cc3e23840e7690f511d48678d75ab8ce39c65242
     type: img
     license-path: zephyr/blobs/licenses/MIMXRT1171_DFP.txt
-    description: "CMSIS pack used by pyOCD for dev_g2_nano"
+    description: "CMSIS pack used by pyOCD for g2_nano"

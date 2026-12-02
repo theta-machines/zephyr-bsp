@@ -1,7 +1,7 @@
 # Copyright 2026 Theta Machines
 # SPDX-License-Identifier: Apache-2.0
 
-if BOARD_DEV_G2_NANO
+if BOARD_G2_NANO
     if WIFI
         config WIFI_NXP
             default y

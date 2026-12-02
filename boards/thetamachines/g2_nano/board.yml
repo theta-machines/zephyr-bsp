@@ -1,6 +1,6 @@
 boards:
-  - name: dev_g2_nano
-    full_name: G2 Nano
+  - name: g2_nano
+    full_name: DEV-G2-NANO
     vendor: thetamachines
     socs:
       - name: mimxrt1176

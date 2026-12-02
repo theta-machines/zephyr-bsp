@@ -10,7 +10,7 @@
 #include <zephyr/dt-bindings/input/input-event-codes.h>
 #include <zephyr/dt-bindings/sensor/lsm6dsv16x.h>
 
-#include "dev_g2_nano-pinctrl.dtsi"
+#include "g2_nano-pinctrl.dtsi"
 
 /* Delete SoC's existing OCRAM definitions (redefine in &ram) */
 /delete-node/ &ocram;
