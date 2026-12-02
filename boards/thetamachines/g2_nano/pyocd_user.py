@@ -21,6 +21,15 @@ def will_connect():
 
 
 
+def will_init_target(target, init_sequence):
+    # The RT1171 doesn't have an M4 core, so ignore its access port (AHB-AP#1)
+    def limit_aps():
+        target.dp.valid_aps = [0]
+
+    init_sequence.insert_before('discovery', ('limit_aps', limit_aps))
+
+
+
 def did_disconnect():
     # Set BOOT_MODE to "internal boot" mode (0x02)
     set_boot_mode(0x02)
