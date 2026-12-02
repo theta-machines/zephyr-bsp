@@ -39,20 +39,20 @@
     };
 
     /* SDIO channel to MAYA-W1 */
-    pinmux_usdhc2: pinmux_usdhc2 {
+    pinmux_usdhc1: pinmux_usdhc1 {
         group0 {
-            pinmux = <&iomuxc_gpio_sd_b2_04_usdhc2_clk>;
+            pinmux = <&iomuxc_gpio_sd_b1_01_usdhc1_clk>;
             drive-strength = "high";
             slew-rate = "fast";
         };
         
         /* Bidirectional pins with pull-up resistors */
         group1 {
-            pinmux = <&iomuxc_gpio_sd_b2_05_usdhc2_cmd>,
-                <&iomuxc_gpio_sd_b2_03_usdhc2_data0>,
-                <&iomuxc_gpio_sd_b2_02_usdhc2_data1>,
-                <&iomuxc_gpio_sd_b2_01_usdhc2_data2>,
-                <&iomuxc_gpio_sd_b2_00_usdhc2_data3>;
+            pinmux = <&iomuxc_gpio_sd_b1_00_usdhc1_cmd>,
+                <&iomuxc_gpio_sd_b1_02_usdhc1_data0>,
+                <&iomuxc_gpio_sd_b1_03_usdhc1_data1>,
+                <&iomuxc_gpio_sd_b1_04_usdhc1_data2>,
+                <&iomuxc_gpio_sd_b1_05_usdhc1_data3>;
             drive-strength = "high";
             slew-rate = "fast";
             bias-pull-up;

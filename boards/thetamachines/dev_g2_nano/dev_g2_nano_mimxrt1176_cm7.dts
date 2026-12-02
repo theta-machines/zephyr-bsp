@@ -157,9 +157,9 @@
 };
 
 /* SDIO channel to MAYA-W1 */
-&usdhc2 {
+&usdhc1 {
     status = "okay";
-    pinctrl-0 = <&pinmux_usdhc2>;
+    pinctrl-0 = <&pinmux_usdhc1>;
     pinctrl-names = "default";
 
     /* 50 MHz for DDR50 mode */
@@ -178,7 +178,7 @@
         pwr-gpios = <&gpio7 9 GPIO_ACTIVE_HIGH>;
 
         /* Module WLAN_RESET pin */
-        sd-gpios = <&gpio10 5 GPIO_ACTIVE_HIGH>;
+        sd-gpios = <&gpio11 15 GPIO_ACTIVE_HIGH>;
     };
 };
 
