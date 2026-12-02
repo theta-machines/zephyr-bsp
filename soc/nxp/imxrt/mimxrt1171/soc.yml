@@ -1,0 +1,15 @@
+# Copyright 2026 Theta Machines
+# SPDX-License-Identifier: Apache-2.0
+#
+# As of Zephyr v4.4.2, the only RT11xx SoCs are the dual-core RT1166/RT1176,
+# which declare one CPU cluster per core. Building the G2 Nano on the RT1176
+# works, but requires a longer and more confusing board target
+# (`-b g2_nano/mimxrt1176/cm7`).
+#
+# Declaring the single-core RT1171 here without `cpuclusters` allows a plain
+# `-b g2_nano` target.
+#
+# This file can be deleted once Zephyr provides an mimxrt1171 declaration.
+
+socs:
+  - name: mimxrt1171

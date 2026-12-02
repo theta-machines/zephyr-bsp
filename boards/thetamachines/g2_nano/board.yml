@@ -3,4 +3,4 @@ boards:
     full_name: DEV-G2-NANO
     vendor: thetamachines
     socs:
-      - name: mimxrt1176
+      - name: mimxrt1171

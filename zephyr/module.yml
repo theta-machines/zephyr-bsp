@@ -3,6 +3,7 @@ build:
   settings:
     board_root: .
     dts_root: .
+    soc_root: .
 blobs:
   # Download a specific CMSIS Pack for pyOCD. This ensures pyOCD can still
   # function even when ARM's and NXP's package indexes are out of sync.

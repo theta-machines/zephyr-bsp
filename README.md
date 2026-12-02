@@ -64,7 +64,7 @@ TODO
 ### Blinking an LED
 1. Build the `blinky` app:
     ```
-    west build -p always -b g2_nano/mimxrt1176/cm7 zephyr/samples/basic/blinky
+    west build -p always -b g2_nano zephyr/samples/basic/blinky
     ```
 
 2. Flash the board:
