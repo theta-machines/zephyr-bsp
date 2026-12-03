@@ -1,0 +1,11 @@
+# Copyright 2026 Theta Machines
+# SPDX-License-Identifier: Apache-2.0
+
+config MISC_RTMC_G2
+	bool "Theta Machines RTMC-G2 motion controller driver"
+	default y
+	depends on DT_HAS_THETAMACHINES_RTMC_G2_ENABLED
+	select SPI
+	select GPIO
+	help
+	  Enable driver for the Theta Machines RTMC-G2 motion controller.

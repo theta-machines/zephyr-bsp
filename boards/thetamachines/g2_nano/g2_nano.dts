@@ -26,7 +26,6 @@
         sw0 = &user_button;
         imu0 = &lsm6dsv;
         rtmc-g2 = &rtmc_g2;
-        rtmc-g2-reset = &rtmc_g2_reset;
     };
 
     chosen {
@@ -48,11 +47,6 @@
 
         user_led: led0 {
             gpios = <&gpio2 25 GPIO_ACTIVE_HIGH>;
-        };
-
-        /* TODO: this shouldn't be in leds */
-        rtmc_g2_reset: rtmc-g2-reset {
-            gpios = <&gpio2 29 GPIO_ACTIVE_LOW>;
         };
     };
 
@@ -108,9 +102,14 @@
     pinctrl-names = "default";
 
     rtmc_g2: rtmc-g2@0 {
-        compatible = "vnd,spi-device";
+        compatible = "thetamachines,rtmc-g2";
         reg = <0>; /* Use CS 0 */
         spi-max-frequency = <DT_FREQ_M(1)>;
+        reset-gpios = <&gpio2 29 GPIO_ACTIVE_LOW>;
+        done-gpios = <&gpio2 27 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+        update-gpios = <&gpio2 26 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>;
+        fault-out-gpios = <&gpio2 28 GPIO_ACTIVE_LOW>;
+        fault-in-gpios = <&gpio2 22 (GPIO_ACTIVE_LOW | GPIO_OPEN_DRAIN | GPIO_PULL_UP)>;
     };
 };
 

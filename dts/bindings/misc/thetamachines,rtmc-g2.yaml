@@ -1,0 +1,29 @@
+# Copyright 2026 Theta Machines
+# SPDX-License-Identifier: Apache-2.0
+
+description: Four-axis closed-loop motion controller
+
+compatible: "thetamachines,rtmc-g2"
+
+include: spi-device.yaml
+
+properties:
+  reset-gpios:
+    type: phandle-array
+    description: RESET_N pin
+
+  done-gpios:
+    type: phandle-array
+    description: DONE pin
+
+  update-gpios:
+    type: phandle-array
+    description: UPDATE pin
+
+  fault-out-gpios:
+    type: phandle-array
+    description: FAULT_OUT pin
+
+  fault-in-gpios:
+    type: phandle-array
+    description: FAULT_IN pin
