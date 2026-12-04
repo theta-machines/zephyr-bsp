@@ -88,3 +88,11 @@ For detailed instructions, see [*Install dependencies*](https://docs.zephyrproje
     ```
     west flash
     ```
+
+> [!TIP]
+> On Linux, if you get an "Access denied (insufficient permissions)" error, install pyOCD's udev rules, then unplug and replug the board:
+>   ```
+>   git clone --depth=1 https://github.com/pyocd/pyOCD /tmp/pyocd
+>   sudo cp /tmp/pyocd/udev/*.rules /etc/udev/rules.d/
+>   sudo udevadm control --reload-rules && sudo udevadm trigger
+>   ```
