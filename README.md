@@ -1,7 +1,24 @@
 ## Getting Started
 
 ### Required Tools
-TODO
+For detailed instructions, see [*Install dependencies*](https://docs.zephyrproject.org/4.4.0/develop/getting_started/index.html#install-dependencies) from Zephyr's Getting Started Guide.
+
+* Windows (PowerShell):
+    ```
+    winget install Kitware.CMake Ninja-build.Ninja oss-winget.gperf Python.Python.3.12 Git.Git oss-winget.dtc wget 7zip.7zip
+    ```
+
+* Linux (Ubuntu):
+    ```
+    sudo apt install --no-install-recommends git cmake ninja-build gperf \
+        ccache dfu-util device-tree-compiler wget python3-dev python3-venv python3-tk \
+        xz-utils file make gcc gcc-multilib g++-multilib libsdl2-dev libmagic1
+    ```
+
+* Mac:
+    ```
+    brew install cmake ninja gperf python3 python-tk ccache qemu dtc libmagic wget openocd
+    ```
 
 ### Workspace Initialization
 1. Create a Python virtual environment: 
