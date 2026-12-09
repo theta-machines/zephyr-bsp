@@ -25,6 +25,7 @@
         led0 = &user_led;
         sw0 = &user_button;
         imu0 = &lsm6dsv;
+        magn0 = &lis2mdl;
         rtmc-g2 = &rtmc_g2;
     };
 
@@ -120,7 +121,7 @@
     pinctrl-names = "default";
 
     /* Set CS pins */
-    cs-gpios = <&gpio6 6 GPIO_ACTIVE_LOW>;
+    cs-gpios = <&gpio6 6 GPIO_ACTIVE_LOW>, <&gpio6 7 GPIO_ACTIVE_LOW>;
 
     /* IMU */
     lsm6dsv: lsm6dsv@0 {
@@ -152,6 +153,14 @@
                 f_int = 30 Hz
         */
         fifo-watermark = <2>;
+    };
+
+    /* Magnetometer */
+    lis2mdl: lis2mdl@1 {
+        status = "okay";
+        compatible = "st,lis2mdl";
+        reg = <1>; /* Use cs-gpios[1] */
+        spi-max-frequency = <DT_FREQ_M(10)>;
     };
 };
 
